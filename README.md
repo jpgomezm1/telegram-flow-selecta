@@ -1,3 +1,18 @@
+> ## ⚠️ Archivado (2026-11-30)
+>
+> Este bot ya no se usa. Su función (que el personal registre llegada y salida
+> con su ubicación) pasó a **Selecta Eventos Manager**
+> ([`jpgomezm1/selecta-eventos-manager`](https://github.com/jpgomezm1/selecta-eventos-manager)):
+>
+> - **Link personal por turno** (`/turno/:token`, sin iniciar sesión): fecha, hora, dirección,
+>   mapa y "Confirmo que voy".
+> - **"Llegué" / "Salí"** con la ubicación del celular; la distancia al lugar se calcula en
+>   la base con la misma fórmula de este bot (Haversine) y un radio configurable.
+> - **Registro del capitán** desde "Mis eventos de hoy", que prima sobre el autorregistro.
+> - **Horas extra, recargos y liquidación quincenal** a partir de esas marcas.
+>
+> El repositorio queda en solo lectura como referencia. No hay que desplegarlo.
+
 # Bot de Telegram con Ubicaciones y Gemini AI
 
 Bot de Telegram que recibe ubicaciones de usuarios y responde con la dirección exacta procesada por Gemini AI.
